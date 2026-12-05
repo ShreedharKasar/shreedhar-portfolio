@@ -1,0 +1,153 @@
+
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills-section {
+  min-height: 100vh;
+  padding: 110px 8%;
+  display: flex;
+  align-items: center;
+
+  background-color: var(--section-bg);
+  color: var(--text-color);
+
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* =========================
+   SKILLS CONTAINER
+========================= */
+
+.skills-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+/* =========================
+   SECTION SUBTITLE
+========================= */
+
+.skills-section .section-subtitle {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.skills-container h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: var(--text-color);
+}
+
+.skills-container h2 span {
+  color: var(--primary-color);
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.skills-intro {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--secondary-text);
+}
+
+/* =========================
+   SKILLS GRID
+========================= */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.skill-card {
+  padding: 30px 20px;
+  border-radius: 15px;
+
+  background-color: var(--card-bg);
+  color: var(--text-color);
+
+  border: 1px solid var(--border-color);
+
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card h3 {
+  color: var(--text-color);
+}
+
+.skill-card p {
+  color: var(--secondary-text);
+}
+/* =========================
+   SKILL ICON
+========================= */
+
+.skill-icon {
+  margin-bottom: 18px;
+  color: var(--primary-color);
+}
+
+/* =========================
+   SKILL TITLE
+========================= */
+
+.skill-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: var(--text-color);
+}
+
+/* =========================
+   SKILL DESCRIPTION
+========================= */
+
+.skill-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--secondary-text);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 90px 5%;
+  }
+
+  .skills-container h2 {
+    font-size: 32px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}

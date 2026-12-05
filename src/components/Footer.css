@@ -1,0 +1,27 @@
+.footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.footer p {
+  color: white;
+  margin-bottom: 12px;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-social a {
+  color: white;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #2563eb;
+}

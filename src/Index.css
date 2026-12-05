@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ALL SECTIONS */
+
+section {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color);
+}
+
+/* PARAGRAPHS */
+
+p {
+  color: var(--secondary-text);
+}
+
+/* CARDS */
+
+.project-card,
+.skill-card,
+.about-card {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* INPUTS */
+
+input,
+textarea {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+/* FOOTER */
+
+footer {
+  background-color: var(--section-bg);
+  color: var(--text-color);
+}
+
+/* LIGHT THEME */
+:root {
+  --bg-color: #ffffff;
+  --section-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text-color: #0f172a;
+  --secondary-text: #475569;
+  --border-color: #e2e8f0;
+  --primary-color: #2563eb;
+  --navbar-bg: #ffffff;
+
+  /* Aliases used by existing CSS */
+  --page-bg: var(--bg-color);
+  --text: var(--text-color);
+  --muted: var(--secondary-text);
+  --border: var(--border-color);
+}
+
+.dark-theme {
+  --bg-color: #0f172a;
+  --section-bg: #111827;
+  --card-bg: #1e293b;
+  --text-color: #f8fafc;
+  --secondary-text: #cbd5e1;
+  --border-color: #334155;
+  --primary-color: #60a5fa;
+  --navbar-bg: #111827;
+
+  /* Aliases used by existing CSS */
+  --page-bg: var(--bg-color);
+  --text: var(--text-color);
+  --muted: var(--secondary-text);
+  --border: var(--border-color);
+}
+
+/* GLOBAL STYLES */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+section {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color);
+}
+
+p {
+  color: var(--secondary-text);
+}
+
+input,
+textarea {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
