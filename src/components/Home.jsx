@@ -67,9 +67,13 @@ const Home = () => {
         </div>
 
         {/* Right Side - Profile */}
-        <div className="home-image">
+        <div className="home-image" data-aos="fade-left">
           <div className="profile-circle">
-            SK
+            <img
+              src="/images/profile.png"
+              alt="Shreedhar Kasar"
+              className="profile-image"
+            />
           </div>
         </div>
 
